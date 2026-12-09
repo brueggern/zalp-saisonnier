@@ -43,5 +43,4 @@ Die Plattform läuft unter einer eigenen Subdomain, z. B. `saisonnier.zalp.ch` (
 ## Offene Fragen
 
 - Werden Stellenportal und Admin-Oberfläche tatsächlich getrennt, und läuft die Admin-Oberfläche unter einer eigenen Adresse?
-
 - Gibt es eine Verbindung zu zalp.ch (z. B. gemeinsame Konten, Verlinkung), oder ist die Plattform ganz unabhängig?
