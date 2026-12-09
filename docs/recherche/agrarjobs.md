@@ -39,7 +39,13 @@ Jedes Inserat hat eine Inseratenummer. Eine Freigabe durch den Betreiber vor der
 ## Suche (Stellensuchende)
 
 - **Startseite und Suche:** Zwei Felder, „Suchbegriff“ und „Ort“ (Ort eintippen oder Region wählen), dazu die Anzahl Stellen („59 Jobs in der Schweiz“) und die aktuellsten Inserate. Die Suche funktioniert ohne Login.
-- **Weitere Filter** (eingeklappt): Kategorie, Einsatzbereich, Anstellungsart, Pensum (von–bis). Auf Mobilgeräten öffnen sich die Filter in einem eigenen Fenster („Suche anpassen“, „Filter anwenden“).
+- **Weitere Filter:** Der Button „Weitere Filter“ öffnet ein Fenster mit allen Filtern (Screenshot vom Benutzer, 2026-12-09). Oben stehen nochmals Suchbegriff und Ort/Region, darunter:
+    - Kategorie (Beruf), 12 Werte, Mehrfachauswahl mit Checkboxen
+    - Einsatzbereich, 17 Werte, Mehrfachauswahl
+    - Anstellungsart: Fest/unbefristet, Temporär/befristet, Praktikum, Lehrstelle, Mehrfachauswahl
+    - Pensum als Schieberegler von 10 bis 100 %, mit zwei Eingabefeldern für Min. und Max.
+
+    Hinter jedem Wert steht die Anzahl passender Inserate, z. B. „Landwirt/in (13)“. Werte ohne Treffer sind ausgegraut, bleiben aber sichtbar. Die Filter werden erst mit „Filter anwenden“ übernommen (Buttons oben und unten), daneben „Abbrechen“ und „Filter löschen“. Auf Mobilgeräten heisst der Einstieg „Suche anpassen“.
 - **Sortierung:** Relevanz, Datum, Titel (und Preis, ein Überbleibsel der Kleinanzeigen-Plattform).
 - **Trefferliste:** 20 Treffer pro Seite. Pro Treffer: Kategorie, Titel, Betrieb, Ort, Merken-Stern. Kein Zeitraum, kein Pensum, kein Datum. Auf dem Desktop wird rechts direkt das erste Inserat angezeigt.
 - **Inseratseite:** Button „Online bewerben“, Kontaktadresse, Einsatzbereich, Anstellungsart, Beschreibung, „Ähnliche Inserate“, „Alle Inserate von diesem Anbieter“, Teilen (WhatsApp, E-Mail, Link usw.), Drucken. Bei anderssprachigen Inseraten gibt es eine automatische Übersetzung mit „Originaltext anzeigen“.
@@ -77,6 +83,7 @@ Darunter der Hinweis, dass man mit dem Absenden den Nutzungs- und Datenschutzbes
 3. **Freitext statt Struktur:** Fast alle wichtigen Angaben stehen nur in der Beschreibung. Felder, die nicht Pflicht sind, bleiben leer (Pensum 1 von 59), und die Filter darauf bringen dann nichts. Für zalp-saisonnier ist der **Einsatzzeitraum** das wichtigste Suchkriterium, bei agrarjobs.ch fehlt er ganz.
 4. **E-Mail im Text umgeht die Plattform:** Die Kontaktdaten im Freitext machen die verborgene E-Mail-Adresse wirkungslos und erschweren den Schutz vor Betrug (QZ-004).
 5. **Suchabo ohne Konto** senkt die Hürde, braucht aber ein Opt-in pro Abo.
+6. **Trefferzahlen im Filter** zeigen vor dem Anwenden, ob sich eine Auswahl lohnt. Bei agrarjobs.ch ist ein grosser Teil der Werte aber leer oder fast leer (z. B. Rebbau, Forstwirtschaft, Praktikum mit 0 Treffern). Die langen Listen wirken dadurch eher überladen.
 
 ## Vorschläge für zalp-saisonnier
 
