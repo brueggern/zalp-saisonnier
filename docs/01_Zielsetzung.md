@@ -13,6 +13,7 @@ Bei der UX lassen wir uns von anderen Plattformen inspirieren. Erster Benchmark 
 | Verein zalp | Auftraggeber, betreibt bereits zalp.ch |
 | Betriebe (Arbeitgeber) | Firmen, Privatpersonen oder sonstige Institutionen. Schreiben Stellen einfach und effizient aus (QZ-001) |
 | Stellensuchende (u. a. Älpler) | Finden Stellen simpel und intuitiv, schreiben sich selbst aus (QZ-002) |
+| Admins (Verein zalp) | Administrieren Inserate, Konten und übrige Daten über die Admin-Oberfläche (FA-018) |
 | Product Owner | Entscheidet über die Prioritäten der Anforderungen |
 | Grafiker | Legt Name, Logo und Artwork fest (RB-005) |
 
