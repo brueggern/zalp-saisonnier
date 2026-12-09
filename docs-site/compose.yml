@@ -1,0 +1,29 @@
+# Doku-Website: nginx hinter dem zentralen Traefik, mit Basic Auth.
+# Der Workflow docs-site.yml kopiert diese Datei mit site/, conf/ (nginx.conf als default.conf, htpasswd)
+# und .env (COMPOSE_PROJECT_NAME, DOCS_NAME, DOCS_HOST) nach ~/apps/<repo>-docs auf den VPS.
+
+services:
+  web:
+    image: nginx:1.29-alpine
+    restart: unless-stopped
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+      - ./conf:/etc/nginx/conf.d:ro
+    networks:
+      - proxy
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.${DOCS_NAME}.rule=Host(`${DOCS_HOST}`)
+      - traefik.http.routers.${DOCS_NAME}.entrypoints=websecure
+      - traefik.http.services.${DOCS_NAME}.loadbalancer.server.port=80
+
+networks:
+  proxy:
+    external: true
