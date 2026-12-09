@@ -80,14 +80,9 @@ Darunter der Hinweis, dass man mit dem Absenden den Nutzungs- und Datenschutzbes
 
 ## Vorschläge für zalp-saisonnier
 
-*Vorschläge von Claude, noch nicht bestätigt.*
+*Vorschläge von Claude. Bestätigte Punkte sind vermerkt, alle anderen sind noch offen.*
 
-**FA-004 (Sich bewerben) konkretisieren:**
-
-- Die Bewerbung läuft über ein Formular auf der Plattform. Es ist kurz und nach dem Vorbild von agrarjobs.ch aufgebaut: Vorname, Nachname, E-Mail, Telefon, Nachricht (Pflicht), Wohnort und PDF-Anhänge (optional). Weil bei uns ein verifiziertes Konto nötig ist, sind die Angaben aus dem Konto vorausgefüllt.
-- Die Bewerbung wird als erste Nachricht der Unterhaltung zwischen Betrieb und Interessent gespeichert und dem Betrieb zusätzlich per E-Mail zugestellt (FA-009). Die E-Mail-Adresse des Betriebs bleibt verborgen.
-- Der Betrieb wählt pro Inserat den Bewerbungsweg: Formular auf der Plattform (Standard) oder Weiterleitung auf ein externes Portal (FA-005). Für Stellensuchende gibt es in beiden Fällen denselben Button.
-- Eine Bewerbung „direkt per E-Mail“ als eigenen Weg bieten wir nicht an.
+**FA-004 (Sich bewerben):** übernommen am 2026-12-09, angepasst. Die Bewerbung ist ein eigener Eintrag, den der Betrieb in seinem Konto pro Inserat sieht. Anhänge sind nur über die Plattform abrufbar, die E-Mail an den Betrieb ist nur ein Hinweis mit Link. Details siehe FA-004.
 
 **FA-005 (Weiterleitung) beibehalten:** Bei agrarjobs.ch nutzt rund ein Drittel der Inserate einen Bewerbungslink, vor allem grössere Firmen. Ohne diese Möglichkeit würden solche Betriebe wohl weniger inserieren. Zum Schutz vor Betrug (QZ-004) könnte die Weiterleitung nur für Firmenkonten oder nach Prüfung möglich sein.
 

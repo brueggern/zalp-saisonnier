@@ -9,3 +9,4 @@ Betriebe und Interessenten können einander Nachrichten schreiben. Die Nachricht
 
 - Priorität?
 - Sind Anhänge (z. B. Lebenslauf) möglich?
+- Werden Nachrichten mit Inhalt per E-Mail zugestellt oder nur als Hinweis mit Link? Bei Bewerbungen ist entschieden, dass die E-Mail nur ein Hinweis ist, ohne Inhalt und ohne Anhänge (FA-004, ergänzt am 2026-12-09).
