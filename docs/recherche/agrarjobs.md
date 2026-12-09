@@ -101,8 +101,8 @@ Darunter der Hinweis, dass man mit dem Absenden den Nutzungs- und Datenschutzbes
 **Für FA-001 und FA-002** (Frage „Welche Angaben gehören in ein Inserat?“ bzw. „Nach welchen Kriterien wird gefiltert?“):
 
 - Einsatzzeitraum als Pflichtangabe (FA-001) und als Filter, Trefferliste mit Zeitraum, Arbeitsort und Betrieb (FA-002): übernommen am 2026-12-09.
-- Filter in FA-002 übernommen am 2026-12-09: sichtbar Suchfeld, Region und Einsatzzeitraum, unter „Weitere Filter“ Branche bzw. Tätigkeit (von den Admins verwaltet) und Pensum, je mit Trefferzahl. Offen: Nur wenige, aber verpflichtende Felder; jeder Filter beruht auf einem Pflichtfeld. Mögliche Felder: Titel, Tätigkeit/Branche, Arbeitsort bzw. Region, Zeitraum, Pensum, Unterkunft ja/nein, Beschreibung.
-- Zusätzlich das Pensum in der Trefferliste, damit Stellensuchende nicht jedes Inserat öffnen müssen (QZ-002).
+- Filter in FA-002 übernommen am 2026-12-09: sichtbar Suchfeld, Region und Einsatzzeitraum, unter „Weitere Filter“ Branche bzw. Tätigkeit (von den Admins verwaltet) und Pensum, je mit Trefferzahl.
+- Angaben im Inserat in FA-001 übernommen am 2026-12-09: Titel, Branche bzw. Tätigkeit, Arbeitsort, Einsatzzeitraum bzw. Antrittsdatum, Pensum und Beschreibung als Pflichtangaben, dazu Unterkunft und Bewerbungslink. Die Trefferliste zeigt auch das Pensum.
 
 **Weitere Anregungen**, die zu bestehenden FAs passen: Suchabo mit täglichem Sammelversand (in FA-014 übernommen am 2026-12-09), allenfalls auch ohne Konto nur mit E-Mail und Opt-in (FA-014 verlangt heute ein Konto), zweigeteilte Ansicht mit Trefferliste und Inserat auf dem Desktop (QZ-002), automatische Übersetzung von Inseraten (FA-010), „Ähnliche Inserate“ und „Alle Inserate dieses Betriebs“ (FA-012), Teilen per WhatsApp und Link.
 

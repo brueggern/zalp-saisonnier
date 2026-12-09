@@ -5,7 +5,7 @@
 
 Der Stellensuchende kann Inserate suchen, filtern und durchstöbern, auch ohne Login.
 
-Der Stellensuchende kann nach Einsatzzeitraum filtern. Die Trefferliste zeigt pro Inserat den Zeitraum, den Arbeitsort und den Betrieb.
+Der Stellensuchende kann nach Einsatzzeitraum filtern. Die Trefferliste zeigt pro Inserat den Zeitraum, den Arbeitsort, den Betrieb und das Pensum.
 
 Sichtbar sind ein Suchfeld, die Region und der Einsatzzeitraum. Unter „Weitere Filter“ folgen Branche bzw. Tätigkeit und das Pensum. Hinter jedem Wert steht die Anzahl passender Inserate. Die Anstellungsart ist kein Filter, weil der Einsatzzeitraum sie weitgehend abdeckt.
 
@@ -16,3 +16,4 @@ Die Liste der Branchen bzw. Tätigkeiten ist kurz und wird von den Admins verwal
 ## Offene Fragen
 
 - Priorität?
+- Wie werden die Regionen eingeteilt: nach Kantonen oder nach Ferienregionen (z. B. Berner Oberland, Engadin)? Die Region wird aus dem Arbeitsort des Inserats abgeleitet (FA-001).
