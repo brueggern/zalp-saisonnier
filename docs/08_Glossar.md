@@ -23,6 +23,7 @@ Die englischen Namen sind bestätigt, werden aber voraussichtlich nochmals angep
 | Profil | Profile | Persönlicher Bereich eines Kontos, enthält u. a. die Merkliste (FA-013) |
 | Merkliste | Watchlist | Gemerkte Inserate (FA-013) |
 | Suchabo | Search subscription | Gespeicherte Suchfilter mit Benachrichtigung bei neuen Inseraten (FA-014) |
+| Meldung | Report (Vorschlag) | Hinweis eines Besuchers, dass ein Inserat verdächtig ist, mit Grund. Wird von den Admins geprüft (FA-019) |
 | Admin | Admin (Vorschlag) | Bestimmte Person des Vereins zalp, die die Plattform administriert (FA-018) |
 | Admin-Oberfläche | Admin panel (Vorschlag) | Oberfläche zum Administrieren von Inseraten, Konten und übrigen Daten (FA-018) |
 | Stellenportal | Job portal (Vorschlag) | Öffentliche Website für Betriebe und Stellensuchende |
