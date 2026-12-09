@@ -93,9 +93,9 @@ Darunter der Hinweis, dass man mit dem Absenden den Nutzungs- und Datenschutzbes
 
 **Für FA-001 und FA-002** (Frage „Welche Angaben gehören in ein Inserat?“ bzw. „Nach welchen Kriterien wird gefiltert?“):
 
-- Einsatzzeitraum (von–bis bzw. Saison) als Pflichtfeld und als Hauptfilter, weil das unser Unterschied zu agrarjobs.ch ist.
+- Einsatzzeitraum als Pflichtangabe (FA-001) und als Filter, Trefferliste mit Zeitraum, Arbeitsort und Betrieb (FA-002): übernommen am 2026-12-09.
 - Nur wenige, aber verpflichtende Felder; jeder Filter beruht auf einem Pflichtfeld. Mögliche Felder: Titel, Tätigkeit/Branche, Arbeitsort bzw. Region, Zeitraum, Pensum, Unterkunft ja/nein, Beschreibung.
-- Trefferliste mit Zeitraum, Ort und Pensum pro Treffer, damit Stellensuchende nicht jedes Inserat öffnen müssen (QZ-002).
+- Zusätzlich das Pensum in der Trefferliste, damit Stellensuchende nicht jedes Inserat öffnen müssen (QZ-002).
 - Suchmaske wie bei agrarjobs.ch: ein Suchfeld und Ort/Region sichtbar, die übrigen Filter eingeklappt.
 
 **Weitere Anregungen**, die zu bestehenden FAs passen: Suchabo ohne Konto nur mit E-Mail und Opt-in (FA-014 verlangt heute ein Konto), automatische Übersetzung von Inseraten (FA-010), „Ähnliche Inserate“ und „Alle Inserate dieses Betriebs“ (FA-012), Teilen per WhatsApp und Link.
