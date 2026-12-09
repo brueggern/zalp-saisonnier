@@ -96,7 +96,7 @@ Darunter der Hinweis, dass man mit dem Absenden den Nutzungs- und Datenschutzbes
 **Neue FAs (Kandidaten):**
 
 - **Verdächtiges Inserat melden:** als FA-019 übernommen am 2026-12-09.
-- **Kontaktdaten im Inseratstext erkennen** (Bezug QZ-004, FA-015): beim Erfassen auf E-Mail-Adressen und Telefonnummern im Text hinweisen. Ob verbieten oder nur hinweisen, wäre zu entscheiden.
+- **Kontaktdaten im Inseratstext erkennen:** als FA-020 übernommen am 2026-12-09, als Hinweis ohne Verbot.
 
 **Für FA-001 und FA-002** (Frage „Welche Angaben gehören in ein Inserat?“ bzw. „Nach welchen Kriterien wird gefiltert?“):
 

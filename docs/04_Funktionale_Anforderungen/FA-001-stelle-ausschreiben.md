@@ -1,7 +1,7 @@
 # FA-001: Stelle ausschreiben
 
 - Funktionsbereich: Inserate
-- Bezug: QZ-001, FA-006, FA-002, [Recherche agrarjobs.ch](../recherche/agrarjobs.md)
+- Bezug: QZ-001, FA-006, FA-002, FA-020, [Recherche agrarjobs.ch](../recherche/agrarjobs.md)
 
 Der Betrieb kann ein Inserat für eine Stelle erfassen. Mehrheitlich sind das Winterstellen bzw. befristete Stellen, es können aber auch Ganzjahresstellen sein.
 
