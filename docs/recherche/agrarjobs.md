@@ -47,10 +47,10 @@ Jedes Inserat hat eine Inseratenummer. Eine Freigabe durch den Betreiber vor der
 
     Hinter jedem Wert steht die Anzahl passender Inserate, z. B. „Landwirt/in (13)“. Werte ohne Treffer sind ausgegraut, bleiben aber sichtbar. Die Filter werden erst mit „Filter anwenden“ übernommen (Buttons oben und unten), daneben „Abbrechen“ und „Filter löschen“. Auf Mobilgeräten heisst der Einstieg „Suche anpassen“.
 - **Sortierung:** Relevanz, Datum, Titel (und Preis, ein Überbleibsel der Kleinanzeigen-Plattform).
-- **Trefferliste:** 20 Treffer pro Seite. Pro Treffer: Kategorie, Titel, Betrieb, Ort, Merken-Stern. Kein Zeitraum, kein Pensum, kein Datum. Auf dem Desktop wird rechts direkt das erste Inserat angezeigt.
+- **Trefferliste:** 20 Treffer pro Seite, darüber Anzahl Inserate und Sortierung. Pro Treffer: Kategorie, Titel, Betrieb, Ort und ein Lesezeichen zum Merken. Kein Zeitraum, kein Pensum, kein Datum. Auf dem Desktop ist die Seite zweigeteilt (Screenshot vom Benutzer, 2026-12-09): links die Trefferliste, rechts das ausgewählte Inserat mit Drucken, Merken und „Online bewerben“ oben rechts. Die Seite wechselt also nicht, wenn man ein Inserat anklickt.
 - **Inseratseite:** Button „Online bewerben“, Kontaktadresse, Einsatzbereich, Anstellungsart, Beschreibung, „Ähnliche Inserate“, „Alle Inserate von diesem Anbieter“, Teilen (WhatsApp, E-Mail, Link usw.), Drucken. Bei anderssprachigen Inseraten gibt es eine automatische Übersetzung mit „Originaltext anzeigen“.
-- **Suchabo:** „Suche abonnieren“ direkt auf der Trefferliste. Es braucht nur eine E-Mail-Adresse und einen Namen, kein Konto. Die E-Mail-Adresse wird per Bestätigungsmail aktiviert (Opt-in). Neue Treffer kommen täglich morgens per E-Mail, jederzeit abbestellbar.
-- **Favoriten:** Inserate lassen sich als Favorit merken.
+- **Suchabo:** „Suche abonnieren“ steht zuoberst in der Trefferliste und speichert die aktuelle Suche samt Filtern. Angemeldet wird das Suchabo im Profil gespeichert und kann dort wieder gelöscht werden (Beobachtung des Benutzers). Laut den Texten der Seite gibt man einen Namen für das Suchabo an. Neue passende Inserate kommen „jeden Morgen“ per E-Mail, also gesammelt einmal täglich und nicht sofort, jederzeit abbestellbar. Das Formular hat auch ein Feld für die E-Mail-Adresse und verschickt eine Bestätigungsmail; vermutlich geht das Suchabo also auch ohne Konto (nicht geprüft). Im Profil lässt sich ein Suchabo ausführen, bearbeiten, deaktivieren und löschen.
+- **Favoriten:** Inserate lassen sich über das Lesezeichen merken. Im Kopf der Seite zeigt ein Lesezeichen-Symbol die Anzahl gemerkter Inserate.
 - **Betrug:** Auf jedem Inserat „Verdächtiges Inserat melden“ (Grund, E-Mail und Telefon für Rückfragen) und ein Link zu Sicherheitstipps. Die Seite bindet reCAPTCHA ein, vermutlich zum Schutz der Formulare.
 
 ## Bewerbung
@@ -82,7 +82,7 @@ Darunter der Hinweis, dass man mit dem Absenden den Nutzungs- und Datenschutzbes
 2. **Das Formular ist kurz:** sechs Felder, PDF-Anhang optional, kein Konto. Die Hürde zum Bewerben ist tief.
 3. **Freitext statt Struktur:** Fast alle wichtigen Angaben stehen nur in der Beschreibung. Felder, die nicht Pflicht sind, bleiben leer (Pensum 1 von 59), und die Filter darauf bringen dann nichts. Für zalp-saisonnier ist der **Einsatzzeitraum** das wichtigste Suchkriterium, bei agrarjobs.ch fehlt er ganz.
 4. **E-Mail im Text umgeht die Plattform:** Die Kontaktdaten im Freitext machen die verborgene E-Mail-Adresse wirkungslos und erschweren den Schutz vor Betrug (QZ-004).
-5. **Suchabo ohne Konto** senkt die Hürde, braucht aber ein Opt-in pro Abo.
+5. **Suchabo als täglicher Sammelversand:** eine E-Mail pro Morgen statt einer pro Inserat. Das hält die Zahl der E-Mails tief.
 6. **Trefferzahlen im Filter** zeigen vor dem Anwenden, ob sich eine Auswahl lohnt. Bei agrarjobs.ch ist ein grosser Teil der Werte aber leer oder fast leer (z. B. Rebbau, Forstwirtschaft, Praktikum mit 0 Treffern). Die langen Listen wirken dadurch eher überladen.
 
 ## Vorschläge für zalp-saisonnier
@@ -105,7 +105,7 @@ Darunter der Hinweis, dass man mit dem Absenden den Nutzungs- und Datenschutzbes
 - Zusätzlich das Pensum in der Trefferliste, damit Stellensuchende nicht jedes Inserat öffnen müssen (QZ-002).
 - Suchmaske wie bei agrarjobs.ch: ein Suchfeld und Ort/Region sichtbar, die übrigen Filter eingeklappt.
 
-**Weitere Anregungen**, die zu bestehenden FAs passen: Suchabo ohne Konto nur mit E-Mail und Opt-in (FA-014 verlangt heute ein Konto), automatische Übersetzung von Inseraten (FA-010), „Ähnliche Inserate“ und „Alle Inserate dieses Betriebs“ (FA-012), Teilen per WhatsApp und Link.
+**Weitere Anregungen**, die zu bestehenden FAs passen: Suchabo mit täglichem Sammelversand (FA-014), allenfalls auch ohne Konto nur mit E-Mail und Opt-in (FA-014 verlangt heute ein Konto), zweigeteilte Ansicht mit Trefferliste und Inserat auf dem Desktop (QZ-002), automatische Übersetzung von Inseraten (FA-010), „Ähnliche Inserate“ und „Alle Inserate dieses Betriebs“ (FA-012), Teilen per WhatsApp und Link.
 
 **QZ-001 und QZ-002:** agrarjobs.ch zeigt, dass ein kurzes Bewerbungsformular und eine Suche mit zwei Feldern genügen. Für QZ-001 wäre ein messbares Ziel denkbar wie „ein Inserat ist mit höchstens N Pflichtfeldern in 5 Minuten erfasst“.
 
