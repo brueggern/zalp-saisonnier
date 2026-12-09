@@ -84,7 +84,7 @@ Darunter der Hinweis, dass man mit dem Absenden den Nutzungs- und Datenschutzbes
 
 **FA-004 (Sich bewerben):** übernommen am 2026-12-09, angepasst. Die Bewerbung ist ein eigener Eintrag, den der Betrieb in seinem Konto pro Inserat sieht. Anhänge sind nur über die Plattform abrufbar, die E-Mail an den Betrieb ist nur ein Hinweis mit Link. Details siehe FA-004.
 
-**FA-005 (Weiterleitung) beibehalten:** Bei agrarjobs.ch nutzt rund ein Drittel der Inserate einen Bewerbungslink, vor allem grössere Firmen. Ohne diese Möglichkeit würden solche Betriebe wohl weniger inserieren. Zum Schutz vor Betrug (QZ-004) könnte die Weiterleitung nur für Firmenkonten oder nach Prüfung möglich sein.
+**FA-005 (Weiterleitung):** übernommen am 2026-12-09. Die Weiterleitung ist grundsätzlich erlaubt. Führt der Link nicht auf die Website des Betriebs oder auf ein bekanntes Bewerbungsportal, prüft ein Admin ihn vor der Veröffentlichung. Details siehe FA-005.
 
 **Neue FAs (Kandidaten):**
 
