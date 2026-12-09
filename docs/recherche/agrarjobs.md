@@ -106,7 +106,9 @@ Darunter der Hinweis, dass man mit dem Absenden den Nutzungs- und Datenschutzbes
 
 **Weitere Anregungen**, die zu bestehenden FAs passen: Suchabo mit täglichem Sammelversand (in FA-014 übernommen am 2026-12-09), allenfalls auch ohne Konto nur mit E-Mail und Opt-in (FA-014 verlangt heute ein Konto), zweigeteilte Ansicht mit Trefferliste und Inserat auf dem Desktop (QZ-002), automatische Übersetzung von Inseraten (FA-010), „Ähnliche Inserate“ und „Alle Inserate dieses Betriebs“ (FA-012), Teilen per WhatsApp und Link.
 
-**QZ-001 und QZ-002:** agrarjobs.ch zeigt, dass ein kurzes Bewerbungsformular und eine Suche mit zwei Feldern genügen. Für QZ-001 wäre ein messbares Ziel denkbar wie „ein Inserat ist mit höchstens N Pflichtfeldern in 5 Minuten erfasst“.
+**Entschieden am 2026-12-09:** Bewerben nur mit verifiziertem Konto (FA-004). Inserieren ist gratis, Laufzeit 30 Tage, vom Admin anpassbar (FA-001).
+
+**QZ-001 und QZ-002:** agrarjobs.ch zeigt, dass ein kurzes Bewerbungsformular und eine Suche mit zwei Feldern genügen. Für QZ-001 übernommen am 2026-12-09: Ein Inserat ist in höchstens 5 Minuten erfasst.
 
 ## Nicht geprüft
 
@@ -116,5 +118,3 @@ Darunter der Hinweis, dass man mit dem Absenden den Nutzungs- und Datenschutzbes
 
 ## Offene Fragen
 
-- Soll die Bewerbung bei uns wie bei agrarjobs.ch auch ohne Konto möglich sein? FA-004 verlangt heute ein verifiziertes Konto.
-- Sollen Inserate bei uns etwas kosten? Bei agrarjobs.ch kostet ein Inserat CHF 69 bzw. 285 für 30 Tage. Die Laufzeit eines Inserats ist bei uns noch offen.

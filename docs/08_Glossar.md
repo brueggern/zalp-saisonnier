@@ -15,7 +15,8 @@ Die englischen Namen sind bestätigt, werden aber voraussichtlich nochmals angep
 | Branche, Tätigkeit | Sector (Vorschlag) | Bereich einer Stelle, z. B. Landwirtschaft oder Gastronomie. Filter in der Suche, Liste von den Admins verwaltet (FA-002, FA-018). „Branche“ und „Tätigkeit“ sind synonym |
 | Pensum | Workload (Vorschlag) | Arbeitspensum in Prozent, Filter in der Suche (FA-002) |
 | Arbeitsort | Work location (Vorschlag) | PLZ und Ort der Stelle, Pflichtangabe im Inserat (FA-001) |
-| Region | Region (Vorschlag) | Wird aus dem Arbeitsort abgeleitet, Filter in der Suche (FA-002) |
+| Region | Region (Vorschlag) | Gebiet mit zugeordneten Postleitzahlen, von den Admins verwaltet. Filter in der Suche (FA-002) |
+| Laufzeit | Duration (Vorschlag) | Dauer, während der ein Inserat online ist. 30 Tage, vom Admin anpassbar (FA-001) |
 | Unterkunft | Accommodation (Vorschlag) | Angabe im Inserat: vorhanden, auf Anfrage oder keine (FA-001) |
 | Antrittsdatum | Start date (Vorschlag) | Beginn der Stelle. Bei Ganzjahresstellen statt des Einsatzzeitraums angegeben (FA-001) |
 | Stellengesuch | Job request | Eine Person schreibt sich selbst aus, mit Fähigkeiten und dem, was sie sucht (FA-003) |

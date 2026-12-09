@@ -11,9 +11,10 @@ Sichtbar sind ein Suchfeld, die Region und der Einsatzzeitraum. Unter „Weitere
 
 Die Liste der Branchen bzw. Tätigkeiten ist kurz und wird von den Admins verwaltet (FA-018). Vorerst enthält sie Landwirtschaft, Skigebiet/Bergbahn, Gastronomie und Hotellerie.
 
-(ergänzt am 2026-12-09 nach der Recherche agrarjobs.ch: Filter und Trefferliste)
+Auch die Regionen werden von den Admins verwaltet (FA-018). Jeder Region sind Postleitzahlen zugeordnet. So findet die Suche alle Inserate, deren Arbeitsort in der gewählten Region liegt (FA-001).
+
+(ergänzt am 2026-12-09 nach der Recherche agrarjobs.ch: Filter, Trefferliste und Regionen)
 
 ## Offene Fragen
 
 - Priorität?
-- Wie werden die Regionen eingeteilt: nach Kantonen oder nach Ferienregionen (z. B. Berner Oberland, Engadin)? Die Region wird aus dem Arbeitsort des Inserats abgeleitet (FA-001).

@@ -3,8 +3,9 @@
 - Qualitätsmerkmal (ISO 25010): Interaktionsfähigkeit (Benutzbarkeit)
 - Bezug: FA-001
 
-Die Erfassung einer Stelle ist für Betriebe möglichst einfach und effizient.
+Die Erfassung einer Stelle ist für Betriebe möglichst einfach und effizient. Ein Inserat ist in höchstens 5 Minuten erfasst.
+
+(ergänzt am 2026-12-09: messbares Ziel)
 
 ## Offene Fragen
 
-- Wie messen wir das, z. B. „ein Inserat ist in höchstens X Minuten erfasst“?
