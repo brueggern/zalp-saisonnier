@@ -101,11 +101,10 @@ Darunter der Hinweis, dass man mit dem Absenden den Nutzungs- und Datenschutzbes
 **Für FA-001 und FA-002** (Frage „Welche Angaben gehören in ein Inserat?“ bzw. „Nach welchen Kriterien wird gefiltert?“):
 
 - Einsatzzeitraum als Pflichtangabe (FA-001) und als Filter, Trefferliste mit Zeitraum, Arbeitsort und Betrieb (FA-002): übernommen am 2026-12-09.
-- Nur wenige, aber verpflichtende Felder; jeder Filter beruht auf einem Pflichtfeld. Mögliche Felder: Titel, Tätigkeit/Branche, Arbeitsort bzw. Region, Zeitraum, Pensum, Unterkunft ja/nein, Beschreibung.
+- Filter in FA-002 übernommen am 2026-12-09: sichtbar Suchfeld, Region und Einsatzzeitraum, unter „Weitere Filter“ Branche bzw. Tätigkeit (von den Admins verwaltet) und Pensum, je mit Trefferzahl. Offen: Nur wenige, aber verpflichtende Felder; jeder Filter beruht auf einem Pflichtfeld. Mögliche Felder: Titel, Tätigkeit/Branche, Arbeitsort bzw. Region, Zeitraum, Pensum, Unterkunft ja/nein, Beschreibung.
 - Zusätzlich das Pensum in der Trefferliste, damit Stellensuchende nicht jedes Inserat öffnen müssen (QZ-002).
-- Suchmaske wie bei agrarjobs.ch: ein Suchfeld und Ort/Region sichtbar, die übrigen Filter eingeklappt.
 
-**Weitere Anregungen**, die zu bestehenden FAs passen: Suchabo mit täglichem Sammelversand (FA-014), allenfalls auch ohne Konto nur mit E-Mail und Opt-in (FA-014 verlangt heute ein Konto), zweigeteilte Ansicht mit Trefferliste und Inserat auf dem Desktop (QZ-002), automatische Übersetzung von Inseraten (FA-010), „Ähnliche Inserate“ und „Alle Inserate dieses Betriebs“ (FA-012), Teilen per WhatsApp und Link.
+**Weitere Anregungen**, die zu bestehenden FAs passen: Suchabo mit täglichem Sammelversand (in FA-014 übernommen am 2026-12-09), allenfalls auch ohne Konto nur mit E-Mail und Opt-in (FA-014 verlangt heute ein Konto), zweigeteilte Ansicht mit Trefferliste und Inserat auf dem Desktop (QZ-002), automatische Übersetzung von Inseraten (FA-010), „Ähnliche Inserate“ und „Alle Inserate dieses Betriebs“ (FA-012), Teilen per WhatsApp und Link.
 
 **QZ-001 und QZ-002:** agrarjobs.ch zeigt, dass ein kurzes Bewerbungsformular und eine Suche mit zwei Feldern genügen. Für QZ-001 wäre ein messbares Ziel denkbar wie „ein Inserat ist mit höchstens N Pflichtfeldern in 5 Minuten erfasst“.
 

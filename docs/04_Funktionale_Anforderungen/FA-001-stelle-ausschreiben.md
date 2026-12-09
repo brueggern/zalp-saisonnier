@@ -13,3 +13,4 @@ Der Einsatzzeitraum (von–bis) ist eine Pflichtangabe. Bei Ganzjahresstellen gi
 
 - Priorität?
 - Welche Angaben gehören ausser dem Einsatzzeitraum in ein Inserat?
+- Sind Region, Branche bzw. Tätigkeit und Pensum Pflichtangaben? Danach wird in der Suche gefiltert (FA-002).
