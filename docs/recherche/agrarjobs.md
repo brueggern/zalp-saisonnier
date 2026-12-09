@@ -104,7 +104,11 @@ Darunter der Hinweis, dass man mit dem Absenden den Nutzungs- und Datenschutzbes
 - Filter in FA-002 übernommen am 2026-12-09: sichtbar Suchfeld, Region und Einsatzzeitraum, unter „Weitere Filter“ Branche bzw. Tätigkeit (von den Admins verwaltet) und Pensum, je mit Trefferzahl.
 - Angaben im Inserat in FA-001 übernommen am 2026-12-09: Titel, Branche bzw. Tätigkeit, Arbeitsort, Einsatzzeitraum bzw. Antrittsdatum, Pensum und Beschreibung als Pflichtangaben, dazu Unterkunft und Bewerbungslink. Die Trefferliste zeigt auch das Pensum.
 
-**Weitere Anregungen**, die zu bestehenden FAs passen: Suchabo mit täglichem Sammelversand (in FA-014 übernommen am 2026-12-09), allenfalls auch ohne Konto nur mit E-Mail und Opt-in (FA-014 verlangt heute ein Konto), zweigeteilte Ansicht mit Trefferliste und Inserat auf dem Desktop (QZ-002), automatische Übersetzung von Inseraten (FA-010), „Ähnliche Inserate“ und „Alle Inserate dieses Betriebs“ (FA-012), Teilen per WhatsApp und Link.
+**Weitere Anregungen** (entschieden am 2026-12-09):
+
+- In FA-002 übernommen: zweigeteilte Ansicht auf dem Desktop, „Ähnliche Inserate“ und „Alle Inserate dieses Betriebs“ auf der Inseratseite, Teilen-Button.
+- In FA-014 übernommen: täglicher Sammelversand für Suchabos.
+- Nicht übernommen: Suchabo ohne Konto (ein Konto ist nötig, FA-014) und automatische Übersetzung von Inseraten (Inserate bleiben in der Originalsprache, FA-010).
 
 **Entschieden am 2026-12-09:** Bewerben nur mit verifiziertem Konto (FA-004). Inserieren ist gratis, Laufzeit 30 Tage, vom Admin anpassbar (FA-001).
 
