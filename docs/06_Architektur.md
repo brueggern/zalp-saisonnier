@@ -4,7 +4,7 @@
 
 ```mermaid
 flowchart LR
-  B[Betrieb / Arbeitgeber] --> S[zalp-saisonier]
+  B[Betrieb / Arbeitgeber] --> S[zalp-saisonnier]
   P[Stellensuchende] --> S
   S -- Benachrichtigungen, Nachrichten --> M[E-Mail]
   S -. Weiterleitung, FA-005 .-> X[Externe Bewerbungsportale]
@@ -27,7 +27,7 @@ Noch offen.
 
 ## Deployment
 
-Die Plattform läuft unter einer eigenen Subdomain, z. B. `saisonier.zalp.ch` (RB-002), auf einem gewöhnlichen Webhosting in der Schweiz, derzeit Cyon (RB-003).
+Die Plattform läuft unter einer eigenen Subdomain, z. B. `saisonnier.zalp.ch` (RB-002), auf einem gewöhnlichen Webhosting in der Schweiz, derzeit Cyon (RB-003).
 
 ## Offene Fragen
 

@@ -3,7 +3,7 @@
 - Kategorie: Technisch
 - Bezug: RB-003
 
-Die Plattform läuft unter einer eigenen Subdomain, z. B. `saisonier.zalp.ch`, und ist von zalp.ch getrennt.
+Die Plattform läuft unter einer eigenen Subdomain, z. B. `saisonnier.zalp.ch`, und ist von zalp.ch getrennt.
 
 ## Offene Fragen
 

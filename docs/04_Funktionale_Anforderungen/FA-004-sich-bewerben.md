@@ -1,9 +1,9 @@
 # FA-004: Sich auf eine Stelle bewerben
 
 - Funktionsbereich: Bewerbung
-- Bezug: FA-005, FA-006, FA-009, RB-001, QZ-004
+- Bezug: FA-005, FA-006, FA-008, FA-009, FA-017, RB-001, QZ-004
 
-Der Stellensuchende kann sich auf ein Inserat bewerben, auf Mobilgeräten wie auf dem Desktop. Dafür braucht er ein Konto.
+Der Stellensuchende kann sich auf ein Inserat bewerben, auf Mobilgeräten wie auf dem Desktop. Dafür braucht er ein verifiziertes Konto (E-Mail bestätigt, FA-008), das nicht gesperrt ist (FA-017).
 
 ## Offene Fragen
 
