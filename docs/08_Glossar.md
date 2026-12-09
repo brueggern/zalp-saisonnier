@@ -11,6 +11,14 @@ Die englischen Namen sind bestätigt, werden aber voraussichtlich nochmals angep
 | Inserat | Job posting | Ausgeschriebene Stelle eines Betriebs (FA-001) |
 | Winterstelle | Winter job | Befristete Stelle im Winter, Hauptfokus der Plattform |
 | Ganzjahresstelle | Year-round job | Stelle ohne saisonale Befristung (FA-001) |
+| Einsatzzeitraum | Employment period (Vorschlag) | Zeitraum (von–bis), in dem die Stelle besetzt ist. Pflichtangabe im Inserat (FA-001) und Filter in der Suche (FA-002) |
+| Branche, Tätigkeit | Sector (Vorschlag) | Bereich einer Stelle, z. B. Landwirtschaft oder Gastronomie. Filter in der Suche, Liste von den Admins verwaltet (FA-002, FA-018). „Branche“ und „Tätigkeit“ sind synonym |
+| Pensum | Workload (Vorschlag) | Arbeitspensum in Prozent, Filter in der Suche (FA-002) |
+| Arbeitsort | Work location (Vorschlag) | PLZ und Ort der Stelle, Pflichtangabe im Inserat (FA-001) |
+| Region | Region (Vorschlag) | Gebiet mit zugeordneten Postleitzahlen, von den Admins verwaltet. Filter in der Suche (FA-002) |
+| Laufzeit | Duration (Vorschlag) | Dauer, während der ein Inserat online ist. 30 Tage, vom Admin anpassbar (FA-001) |
+| Unterkunft | Accommodation (Vorschlag) | Angabe im Inserat: vorhanden, auf Anfrage oder keine (FA-001) |
+| Antrittsdatum | Start date (Vorschlag) | Beginn der Stelle. Bei Ganzjahresstellen statt des Einsatzzeitraums angegeben (FA-001) |
 | Stellengesuch | Job request | Eine Person schreibt sich selbst aus, mit Fähigkeiten und dem, was sie sucht (FA-003) |
 | Bewerbung | Application | Bewerbung eines Stellensuchenden auf ein Inserat (FA-004) |
 | Nachricht | Message | Nachricht zwischen Betrieb und Interessent, in der Datenbank gespeichert und per E-Mail zugestellt (FA-009) |
@@ -19,6 +27,7 @@ Die englischen Namen sind bestätigt, werden aber voraussichtlich nochmals angep
 | Profil | Profile | Persönlicher Bereich eines Kontos, enthält u. a. die Merkliste (FA-013) |
 | Merkliste | Watchlist | Gemerkte Inserate (FA-013) |
 | Suchabo | Search subscription | Gespeicherte Suchfilter mit Benachrichtigung bei neuen Inseraten (FA-014) |
+| Meldung | Report (Vorschlag) | Hinweis eines Besuchers, dass ein Inserat verdächtig ist, mit Grund. Wird von den Admins geprüft (FA-019) |
 | Admin | Admin (Vorschlag) | Bestimmte Person des Vereins zalp, die die Plattform administriert (FA-018) |
 | Admin-Oberfläche | Admin panel (Vorschlag) | Oberfläche zum Administrieren von Inseraten, Konten und übrigen Daten (FA-018) |
 | Stellenportal | Job portal (Vorschlag) | Öffentliche Website für Betriebe und Stellensuchende |

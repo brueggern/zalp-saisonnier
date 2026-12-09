@@ -1,7 +1,7 @@
 # FA-012: Ähnliche Inserate gruppieren
 
 - Funktionsbereich: Inserate
-- Bezug: FA-001, FA-002
+- Bezug: FA-001, FA-002 (ähnliche Inserate auf der Inseratseite)
 
 Ähnliche Inserate lassen sich gruppieren.
 
