@@ -1,0 +1,99 @@
+name: Doku-Website ausrollen
+
+# Baut aus docs/ eine Website (Zensical) und rollt sie auf den VPS aus: nginx mit Basic Auth
+# hinter Traefik, unter https://<DOCS_HOST>. Vorlage aus dem Skill arc42-workflow.
+#
+# Secrets: VPS_HOST, VPS_USER, VPS_SSH_KEY, VPS_SSH_KNOWN_HOSTS (optional VPS_SSH_PORT),
+#          DOCS_USER, DOCS_PASSWORD (Login für die Website)
+# Variable: DOCS_HOST (Domain, z. B. docs.projekt.example.com)
+# Fehlt etwas davon, wird die Website nur gebaut und das Deployment mit einer Warnung übersprungen.
+
+on:
+  push:
+    branches: [main]
+    paths: ['docs/**', 'docs-site/**', '.github/workflows/docs-site.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docs-site
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SSH_TARGET: ${{ secrets.VPS_USER }}@${{ secrets.VPS_HOST }}
+      SSH_PORT: ${{ secrets.VPS_SSH_PORT || '22' }}
+    steps:
+      - name: Secrets prüfen
+        id: secrets
+        env:
+          HOST: ${{ secrets.VPS_HOST }}
+          USER: ${{ secrets.VPS_USER }}
+          KEY: ${{ secrets.VPS_SSH_KEY }}
+          KNOWN: ${{ secrets.VPS_SSH_KNOWN_HOSTS }}
+          DOCS_USER: ${{ secrets.DOCS_USER }}
+          DOCS_PASSWORD: ${{ secrets.DOCS_PASSWORD }}
+          DOCS_HOST: ${{ vars.DOCS_HOST }}
+        run: |
+          if [ -n "$HOST" ] && [ -n "$USER" ] && [ -n "$KEY" ] && [ -n "$KNOWN" ] \
+            && [ -n "$DOCS_USER" ] && [ -n "$DOCS_PASSWORD" ] && [ -n "$DOCS_HOST" ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Secrets oder Variable DOCS_HOST fehlen, Deployment wird übersprungen (siehe Kopf von docs-site.yml)."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Website bauen
+        run: |
+          pip install 'zensical>=0.1.6,<0.2'
+          python docs-site/build.py
+          zensical build --clean -f docs-site/build/zensical.toml
+
+      - name: Paket zusammenstellen
+        if: steps.secrets.outputs.ok == 'true'
+        env:
+          DOCS_USER: ${{ secrets.DOCS_USER }}
+          DOCS_PASSWORD: ${{ secrets.DOCS_PASSWORD }}
+          DOCS_HOST: ${{ vars.DOCS_HOST }}
+        run: |
+          name=$(printf '%s-docs' "${GITHUB_REPOSITORY#*/}" | tr '[:upper:]' '[:lower:]' | tr -c 'a-z0-9' '-')
+          mkdir -p out/conf
+          cp -r docs-site/build/site out/site
+          cp docs-site/compose.yml out/compose.yml
+          cp docs-site/nginx.conf out/conf/default.conf
+          printf '%s:%s\n' "$DOCS_USER" "$(printf '%s' "$DOCS_PASSWORD" | openssl passwd -6 -stdin)" > out/conf/htpasswd
+          printf 'COMPOSE_PROJECT_NAME=%s\nDOCS_NAME=%s\nDOCS_HOST=%s\n' "$name" "$name" "$DOCS_HOST" > out/.env
+          echo "DEPLOY_PATH=apps/$name" >> "$GITHUB_ENV"
+
+      - name: SSH einrichten
+        if: steps.secrets.outputs.ok == 'true'
+        env:
+          SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.VPS_SSH_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/id_ed25519
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/id_ed25519 ~/.ssh/known_hosts
+
+      - name: Dateien übertragen
+        if: steps.secrets.outputs.ok == 'true'
+        run: |
+          rsync -az --delete --mkpath -e "ssh -p $SSH_PORT" \
+            out/ "$SSH_TARGET:$DEPLOY_PATH/"
+
+      - name: Container starten
+        if: steps.secrets.outputs.ok == 'true'
+        run: |
+          ssh -p "$SSH_PORT" "$SSH_TARGET" \
+            "docker network inspect proxy >/dev/null 2>&1 || docker network create proxy; cd $DEPLOY_PATH && docker compose up -d --remove-orphans && docker compose exec -T web nginx -s reload && docker compose ps"
