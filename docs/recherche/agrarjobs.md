@@ -95,7 +95,7 @@ Darunter der Hinweis, dass man mit dem Absenden den Nutzungs- und Datenschutzbes
 
 **Neue FAs (Kandidaten):**
 
-- **Verdächtiges Inserat melden** (Bezug QZ-004, FA-015, FA-018): Jeder kann ein Inserat mit Begründung melden, die Meldung landet bei den Admins.
+- **Verdächtiges Inserat melden:** als FA-019 übernommen am 2026-12-09.
 - **Kontaktdaten im Inseratstext erkennen** (Bezug QZ-004, FA-015): beim Erfassen auf E-Mail-Adressen und Telefonnummern im Text hinweisen. Ob verbieten oder nur hinweisen, wäre zu entscheiden.
 
 **Für FA-001 und FA-002** (Frage „Welche Angaben gehören in ein Inserat?“ bzw. „Nach welchen Kriterien wird gefiltert?“):

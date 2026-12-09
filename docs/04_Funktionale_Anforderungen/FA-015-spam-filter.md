@@ -1,7 +1,7 @@
 # FA-015: Spam-Filter für Inserate und Bewerbungen
 
 - Funktionsbereich: Sicherheit
-- Bezug: QZ-004, FA-001, FA-004
+- Bezug: QZ-004, FA-001, FA-004, FA-019
 
 Die App muss Inserate und Bewerbungen beim Erstellen mit einem intelligenten Spam-Filter prüfen.
 
