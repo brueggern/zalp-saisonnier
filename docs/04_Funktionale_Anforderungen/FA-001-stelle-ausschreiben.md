@@ -22,13 +22,12 @@ Ein Inserat enthält folgende Angaben:
 
 Name und Adresse des Betriebs kommen aus dem Konto und werden nicht pro Inserat erfasst. Die Trefferliste zeigt zusätzlich zum Zeitraum, Arbeitsort und Betrieb auch das Pensum (FA-002).
 
-Das Ausschreiben ist für Betriebe gratis. Ein Inserat bleibt 30 Tage online. Der Admin kann die Laufzeit anpassen (FA-018). Der Betrieb kann ein Inserat in seinem Konto verlängern. Es bleibt dann für eine weitere Laufzeit online.
+Das Ausschreiben ist für Betriebe gratis. Ein Inserat bleibt 30 Tage online. Der Admin kann die Laufzeit für einzelne Inserate anpassen (FA-018). Der Betrieb kann ein Inserat in seinem Konto verlängern. Es bleibt dann für eine weitere Laufzeit online.
 
-(ergänzt am 2026-12-10: Verlängern)
+(ergänzt am 2026-12-10: Verlängern, Laufzeit pro Inserat anpassbar)
 
 (ergänzt am 2026-12-09 nach der Recherche agrarjobs.ch: Einsatzzeitraum, Angaben im Inserat, Kosten und Laufzeit)
 
 ## Offene Fragen
 
 - Priorität?
-- Passt der Admin die Laufzeit für alle Inserate an oder für einzelne Inserate?

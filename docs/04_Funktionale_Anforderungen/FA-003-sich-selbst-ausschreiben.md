@@ -5,12 +5,11 @@
 
 Der Stellensuchende kann sich selbst ausschreiben und nennen, welche Fähigkeiten er hat und was er sucht.
 
-Der Stellensuchende kann sein Stellengesuch in seinem Konto verlängern, wie der Betrieb sein Inserat (FA-001).
+Ein Stellengesuch bleibt 30 Tage online. Die Laufzeit ist konfigurierbar. Der Stellensuchende kann sein Stellengesuch in seinem Konto verlängern, wie der Betrieb sein Inserat (FA-001).
 
-(ergänzt am 2026-12-10: Verlängern)
+(ergänzt am 2026-12-10: Laufzeit und Verlängern)
 
 ## Offene Fragen
 
 - Priorität?
-- Wie lange bleibt ein Stellengesuch online? Gilt dieselbe Laufzeit wie für Inserate (30 Tage, FA-001)?
 - Können Betriebe Stellengesuche durchsuchen und die Person kontaktieren?

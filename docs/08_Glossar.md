@@ -16,7 +16,7 @@ Die englischen Namen sind bestätigt, werden aber voraussichtlich nochmals angep
 | Pensum | Workload (Vorschlag) | Arbeitspensum in Prozent, Filter in der Suche (FA-002) |
 | Arbeitsort | Work location (Vorschlag) | PLZ und Ort der Stelle, Pflichtangabe im Inserat (FA-001) |
 | Region | Region (Vorschlag) | Gebiet mit zugeordneten Postleitzahlen, von den Admins verwaltet. Filter in der Suche (FA-002) |
-| Laufzeit | Duration (Vorschlag) | Dauer, während der ein Inserat online ist. 30 Tage, vom Admin anpassbar (FA-001) |
+| Laufzeit | Duration (Vorschlag) | Dauer, während der ein Inserat oder Stellengesuch online ist. 30 Tage, verlängerbar; bei Inseraten vom Admin pro Inserat anpassbar, bei Stellengesuchen konfigurierbar (FA-001, FA-003) |
 | Unterkunft | Accommodation (Vorschlag) | Angabe im Inserat: vorhanden, auf Anfrage oder keine (FA-001) |
 | Antrittsdatum | Start date (Vorschlag) | Beginn der Stelle. Bei Ganzjahresstellen statt des Einsatzzeitraums angegeben (FA-001) |
 | Stellengesuch | Job request | Eine Person schreibt sich selbst aus, mit Fähigkeiten und dem, was sie sucht (FA-003) |
