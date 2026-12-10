@@ -1,36 +1,19 @@
 # Architektur
 
-## Kontext
+## Kontextabgrenzung
 
-```mermaid
-flowchart LR
-  B[Betrieb / Arbeitgeber] --> S[zalp-saisonnier]
-  P[Stellensuchende] --> S
-  A[Admins Verein zalp] --> S
-  S -- Benachrichtigungen, Nachrichten --> M[E-Mail]
-  S -. Weiterleitung, FA-005 .-> X[Externe Bewerbungsportale]
-  Z[zalp.ch] ~~~ S
-```
+Fachlicher Kontext: das System als Blackbox mit seinen Akteuren und Fremdsystemen. Die Beschriftung der Linien nennt, was ausgetauscht wird.
 
-- **Betriebe / Arbeitgeber** schreiben Stellen aus (FA-001) und kommunizieren mit Interessenten (FA-009).
-- **Stellensuchende** suchen Stellen (FA-002), schreiben sich selbst aus (FA-003) und bewerben sich (FA-004).
-- **Admins** des Vereins zalp administrieren Inserate, Konten und übrige Daten über die Admin-Oberfläche (FA-018).
-- **E-Mail:** Opt-in (FA-008), Nachrichten (FA-009) und Suchabos (FA-014). Nachrichten werden zusätzlich in der Datenbank gespeichert (QZ-005).
-- **Externe Bewerbungsportale:** allenfalls Weiterleitung aus einem Inserat (FA-005, noch offen).
-- **zalp.ch:** vermittelt Sommerstellen, ist eigenständig und nicht Teil dieses Projekts (RB-002).
+![Fachlicher Kontext](diagramme/kontext.svg)
 
-## Bausteinsicht
+Quelle: [diagramme/kontext.puml](diagramme/kontext.puml) (PlantUML)
 
-```mermaid
-flowchart LR
-  W[Stellenportal] --> D[(Gemeinsame Daten)]
-  AO[Admin-Oberfläche] --> D
-```
-
-- **Stellenportal:** öffentliche Website für Betriebe und Stellensuchende.
-- **Admin-Oberfläche** (FA-018): für die Admins des Vereins zalp, mit 2FA als Standard (FA-007).
-
-Stellenportal und Admin-Oberfläche können fachlich und technisch getrennt sein. Gemeinsam ist nur die Datenstruktur.
+| Kommunikationspartner | Eingabe an das System | Ausgabe vom System |
+|---|---|---|
+| Betrieb | Inserate, Nachrichten | Bewerbungen, Nachrichten |
+| Stellensuchende | Suchanfragen, eigene Inserate, Bewerbungen, Nachrichten | Inserate, Suchergebnisse, Nachrichten |
+| Admin (Verein zalp) | Prüfentscheide, Verwaltung von Inseraten und Konten | Zu prüfende Inserate, Meldungen |
+| Mailprovider | – | E-Mails (Opt-in, Benachrichtigungen, Suchabos) |
 
 ## Datenmodell
 
@@ -39,6 +22,8 @@ Noch offen.
 ## Deployment
 
 Die Plattform läuft unter einer eigenen Subdomain, z. B. `saisonnier.zalp.ch` (RB-002), auf einem gewöhnlichen Webhosting in der Schweiz, derzeit Cyon (RB-003).
+
+Der Quellcode liegt auf GitHub (RB-006). Build und Deployment laufen über GitHub Actions (ADR-001).
 
 ## Offene Fragen
 
