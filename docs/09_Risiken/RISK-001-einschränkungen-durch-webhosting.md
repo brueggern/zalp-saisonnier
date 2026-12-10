@@ -9,3 +9,5 @@ Ein gewöhnliches Webhosting wie Cyon (RB-003) schränkt die technischen Möglic
 Wahrscheinlichkeit: mittel. Auswirkung: mittel bis hoch, weil Qualitätsziele betroffen sind.
 
 Massnahmen: Das genaue Cyon-Angebot klären (RB-003) und die Architektur von Anfang an darauf ausrichten. Für den Mailversand allenfalls einen spezialisierten Dienst prüfen.
+
+Mit einem selbst betreuten VPS statt Webhosting würde das Risiko weitgehend entfallen. Das wird mit dem Verein abgeklärt (ADR-002). (ergänzt am 2026-12-10)
