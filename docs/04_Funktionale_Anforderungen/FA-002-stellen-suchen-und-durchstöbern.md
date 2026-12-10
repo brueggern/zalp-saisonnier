@@ -1,7 +1,7 @@
 # FA-002: Stellen suchen und durchstöbern
 
 - Funktionsbereich: Suche
-- Bezug: QZ-002, QZ-003, RB-001, FA-001, FA-012, FA-014, FA-018, [Recherche agrarjobs.ch](../recherche/agrarjobs.md)
+- Bezug: QZ-002, QZ-003, RB-001, FA-001, FA-012, FA-014, FA-018, RB-003, [Recherche agrarjobs.ch](../recherche/agrarjobs.md)
 
 Der Stellensuchende kann Inserate suchen, filtern und durchstöbern, auch ohne Login.
 
@@ -23,3 +23,4 @@ Auf der Inseratseite sieht der Stellensuchende ähnliche Inserate und kann alle 
 
 - Priorität?
 - Wann gilt ein Inserat als ähnlich (z. B. gleiche Branche, Region oder überlappender Einsatzzeitraum)?
+- Idee (2026-12-10): Eine KI bestimmt, welche Inserate ähnlich sind, z. B. ein Klassifizierungs- bzw. Entscheidungsmodell („System One“). Was technisch machbar ist, ist noch zu prüfen; auf dem Webhosting (RB-003) bräuchte es wohl einen externen Dienst.
