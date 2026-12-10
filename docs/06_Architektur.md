@@ -14,6 +14,8 @@ Quelle: [diagramme/kontext.puml](diagramme/kontext.puml) (PlantUML)
 | Stellensuchende | Suchanfragen, eigene Inserate, Bewerbungen, Nachrichten | Inserate, Suchergebnisse, Nachrichten |
 | Admin (Verein zalp) | Prüfentscheide, Verwaltung von Inseraten und Konten | Zu prüfende Inserate, Meldungen |
 | Mailprovider | – | E-Mails (Opt-in, Benachrichtigungen, Suchabos) |
+| Externes Bewerbungsportal | – | Weiterleitung der Stellensuchenden per Link aus dem Inserat |
+| zalp.ch | – | – (eigenständig, keine Schnittstelle) |
 
 ## Datenmodell
 
