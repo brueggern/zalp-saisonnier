@@ -2,20 +2,16 @@
 
 ## Kontextabgrenzung
 
-Fachlicher Kontext: das System als Blackbox mit seinen Akteuren und Fremdsystemen. Die Beschriftung der Linien nennt, was ausgetauscht wird.
-
 ![Fachlicher Kontext](diagramme/kontext.svg)
 
 Quelle: [diagramme/kontext.puml](diagramme/kontext.puml) (PlantUML)
 
-| Kommunikationspartner | Eingabe an das System | Ausgabe vom System |
-|---|---|---|
-| Betrieb | Inserate, Nachrichten | Bewerbungen, Nachrichten |
-| Stellensuchende | Suchanfragen, eigene Inserate, Bewerbungen, Nachrichten | Inserate, Suchergebnisse, Nachrichten |
-| Admin (Verein zalp) | Prüfentscheide, Verwaltung von Inseraten und Konten | Zu prüfende Inserate, Meldungen |
-| Mailprovider | – | E-Mails (Opt-in, Benachrichtigungen, Suchabos) |
-| Externes Bewerbungsportal | – | Weiterleitung der Stellensuchenden per Link aus dem Inserat |
-| zalp.ch | – | – (eigenständig, keine Schnittstelle) |
+- **Betriebe / Arbeitgeber** schreiben Stellen aus (FA-001) und kommunizieren mit Interessenten (FA-009).
+- **Stellensuchende** suchen Stellen (FA-002), schreiben sich selbst aus (FA-003) und bewerben sich (FA-004).
+- **Admins** des Vereins zalp administrieren Inserate, Konten und übrige Daten über die Admin-Oberfläche (FA-018).
+- **Mailprovider:** Opt-in (FA-008), Nachrichten (FA-009) und Suchabos (FA-014). Nachrichten werden zusätzlich in der Datenbank gespeichert (QZ-005).
+- **Externes Bewerbungsportal:** allenfalls Weiterleitung aus einem Inserat (FA-005, noch offen).
+- **zalp.ch:** vermittelt Sommerstellen, ist eigenständig und nicht Teil dieses Projekts (RB-002).
 
 ## Datenmodell
 

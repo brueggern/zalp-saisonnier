@@ -28,12 +28,12 @@ component "Mailprovider" <<Fremdsystem>> as M
 component "Externes\nBewerbungsportal" <<Fremdsystem>> as X
 component "zalp.ch" <<Fremdsystem>> as Z
 
-B -- S : Inserate,\nBewerbungen,\nNachrichten
-P -- S : Suche,\nBewerbungen,\nNachrichten
-A -- S : Prüfung und\nVerwaltung
+B -- S
+P -- S
+A -- S
 
-S --> M : E-Mails
-S --> X : Weiterleitung\n(Link)
+S --> M
+S --> X
 S -[hidden]- Z
 
 @enduml
