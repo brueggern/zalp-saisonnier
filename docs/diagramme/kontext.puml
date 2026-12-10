@@ -1,0 +1,39 @@
+@startuml kontext
+' Fachlicher Kontext (arc42 Kapitel 3) als UML-Komponentendiagramm.
+' SVG neu erzeugen: java -jar plantuml.jar -tsvg docs/diagramme/kontext.puml
+
+left to right direction
+skinparam shadowing false
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam ArrowColor #555555
+skinparam ArrowFontSize 11
+skinparam ArrowFontColor #333333
+skinparam ActorBorderColor #333333
+skinparam ActorBackgroundColor #FFFFFF
+skinparam ComponentStyle uml2
+skinparam ComponentBorderColor #333333
+skinparam ComponentBackgroundColor<<System>> #DCEBFA
+skinparam ComponentBackgroundColor<<Fremdsystem>> #EEEEEE
+skinparam nodesep 50
+skinparam ranksep 160
+
+actor "Betrieb" as B
+actor "Stellensuchende" as P
+actor "Admin\n(Verein zalp)" as A
+
+component "\n\n<size:18><b>zalp-saisonnier</b></size>\n\n\n" <<System>> as S
+
+component "Mailprovider" <<Fremdsystem>> as M
+component "Externes\nBewerbungsportal" <<Fremdsystem>> as X
+component "zalp.ch" <<Fremdsystem>> as Z
+
+B -- S
+P -- S
+A -- S
+
+S --> M
+S --> X
+S -[hidden]- Z
+
+@enduml
