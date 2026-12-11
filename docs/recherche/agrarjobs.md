@@ -4,7 +4,7 @@
 - Stand: 2026-12-09 (59 Inserate online, alle angesehen)
 - Bezug: Zielsetzung, FA-001, FA-002, FA-004, FA-005, FA-014, QZ-001, QZ-002, QZ-004
 
-Ziel der Recherche: verstehen, wie agrarjobs.ch Inserate erfasst, die Suche anbietet und Bewerbungen abwickelt (Formulare, E-Mail, Weiterleitung auf Bewerbungsportale), und daraus Vorschläge für zalp-saisonnier ableiten. Die Vorschläge sind noch nicht bestätigt und werden erst nach Freigabe in FAs oder QZs übernommen.
+Ziel der Recherche: verstehen, wie agrarjobs.ch Inserate erfasst, die Suche anbietet und Bewerbungen abwickelt (Formulare, E-Mail, Weiterleitung auf Bewerbungsportale), und daraus Vorschläge für zalp-winterstellen ableiten. Die Vorschläge sind noch nicht bestätigt und werden erst nach Freigabe in FAs oder QZs übernommen.
 
 ## Überblick
 
@@ -80,12 +80,12 @@ Darunter der Hinweis, dass man mit dem Absenden den Nutzungs- und Datenschutzbes
 
 1. **Ein Button, zwei Wege:** Für Stellensuchende ist der Einstieg immer gleich („Online bewerben“), dahinter entweder das Formular oder das externe Portal. Das ist einfach und deckt Kleinbetriebe wie grosse Firmen ab.
 2. **Das Formular ist kurz:** sechs Felder, PDF-Anhang optional, kein Konto. Die Hürde zum Bewerben ist tief.
-3. **Freitext statt Struktur:** Fast alle wichtigen Angaben stehen nur in der Beschreibung. Felder, die nicht Pflicht sind, bleiben leer (Pensum 1 von 59), und die Filter darauf bringen dann nichts. Für zalp-saisonnier ist der **Einsatzzeitraum** das wichtigste Suchkriterium, bei agrarjobs.ch fehlt er ganz.
+3. **Freitext statt Struktur:** Fast alle wichtigen Angaben stehen nur in der Beschreibung. Felder, die nicht Pflicht sind, bleiben leer (Pensum 1 von 59), und die Filter darauf bringen dann nichts. Für zalp-winterstellen ist der **Einsatzzeitraum** das wichtigste Suchkriterium, bei agrarjobs.ch fehlt er ganz.
 4. **E-Mail im Text umgeht die Plattform:** Die Kontaktdaten im Freitext machen die verborgene E-Mail-Adresse wirkungslos und erschweren den Schutz vor Betrug (QZ-004).
 5. **Suchabo als täglicher Sammelversand:** eine E-Mail pro Morgen statt einer pro Inserat. Das hält die Zahl der E-Mails tief.
 6. **Trefferzahlen im Filter** zeigen vor dem Anwenden, ob sich eine Auswahl lohnt. Bei agrarjobs.ch ist ein grosser Teil der Werte aber leer oder fast leer (z. B. Rebbau, Forstwirtschaft, Praktikum mit 0 Treffern). Die langen Listen wirken dadurch eher überladen.
 
-## Vorschläge für zalp-saisonnier
+## Vorschläge für zalp-winterstellen
 
 *Vorschläge von Claude. Bestätigte Punkte sind vermerkt, alle anderen sind noch offen.*
 

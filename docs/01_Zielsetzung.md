@@ -2,7 +2,7 @@
 
 Für viele Älpler geht die Stellensuche nach dem Alpsommer im Herbst weiter: Sie suchen eine Winterstelle bzw. eine befristete Arbeit. Die Sommerstellen werden über zalp.ch vermittelt. Dort können Stellen und Stellengesuche (Personen schreiben sich selbst aus) erstellt und Leute kontaktiert werden. zalp.ch ist nicht Teil dieses Projekts und wird nur zur Erläuterung der Ausgangslage erwähnt.
 
-Der Verein zalp hat den Auftrag gefasst, eine Winterstellenbörse aufzubauen, Arbeitsname **zalp-saisonnier** (RB-005). Damit werden Winterstellen und weitere befristete Stellen ausgeschrieben, ebenso Ganzjahresstellen. Die Stellensuche soll simpel, übersichtlich und effizient sein. Zudem können sich Personen selbst ausschreiben und nennen, welche Fähigkeiten sie haben und was sie suchen. Eine Plattform, die sich gezielt auf Saisonjobs (vor allem im Winter) spezialisiert, fehlt derzeit.
+Der Verein zalp hat den Auftrag gefasst, eine Winterstellenbörse aufzubauen, Arbeitsname **zalp-winterstellen** (RB-005). Damit werden Winterstellen und weitere befristete Stellen ausgeschrieben, ebenso Ganzjahresstellen. Die Stellensuche soll simpel, übersichtlich und effizient sein. Zudem können sich Personen selbst ausschreiben und nennen, welche Fähigkeiten sie haben und was sie suchen. Eine Plattform, die sich gezielt auf Saisonjobs (vor allem im Winter) spezialisiert, fehlt derzeit.
 
 Bei der UX lassen wir uns von anderen Plattformen inspirieren. Erster Benchmark ist [agrarjobs.ch](https://www.agrarjobs.ch/de/) (siehe FA-004).
 

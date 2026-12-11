@@ -22,7 +22,7 @@ actor "Betrieb" as B
 actor "Stellensuchende" as P
 actor "Admin\n(Verein zalp)" as A
 
-component "\n\n<size:18><b>zalp-saisonnier</b></size>\n\n\n" <<System>> as S
+component "\n\n<size:18><b>zalp-winterstellen</b></size>\n\n\n" <<System>> as S
 
 component "Mailprovider" <<Fremdsystem>> as M
 component "Externes\nBewerbungsportal" <<Fremdsystem>> as X

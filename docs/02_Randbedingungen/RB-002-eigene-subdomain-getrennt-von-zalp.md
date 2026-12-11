@@ -3,7 +3,7 @@
 - Kategorie: Technisch
 - Bezug: RB-003
 
-Die Plattform läuft unter einer eigenen Subdomain, z. B. `saisonnier.zalp.ch`, und ist von zalp.ch getrennt.
+Die Plattform läuft unter einer eigenen Subdomain, derzeit `winterstellen.zalp.ch`, und ist von zalp.ch getrennt. Die Doku-Website liegt unter `docs.winterstellen.zalp.ch` (geändert am 2026-12-11, vorher `saisonnier.zalp.ch`, RB-005).
 
 ## Offene Fragen
 

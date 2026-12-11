@@ -19,7 +19,7 @@ Noch offen.
 
 ## Deployment
 
-Die Plattform läuft unter einer eigenen Subdomain, z. B. `saisonnier.zalp.ch` (RB-002), auf einem gewöhnlichen Webhosting in der Schweiz, derzeit Cyon (RB-003). Vorgeschlagen ist stattdessen ein selbst betreuter VPS bei Infomaniak, das wird mit dem Verein abgeklärt (ADR-002).
+Die Plattform läuft unter einer eigenen Subdomain, derzeit `winterstellen.zalp.ch` (RB-002), auf einem gewöhnlichen Webhosting in der Schweiz, derzeit Cyon (RB-003). Vorgeschlagen ist stattdessen ein selbst betreuter VPS bei Infomaniak, das wird mit dem Verein abgeklärt (ADR-002).
 
 Der Quellcode liegt auf GitHub (RB-006). Build und Deployment laufen über GitHub Actions (ADR-001).
 
