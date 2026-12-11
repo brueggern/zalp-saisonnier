@@ -2,7 +2,7 @@
 # von docs/, deshalb steht hier kein nav. Doku: https://zensical.org/docs/
 
 [project]
-site_name = "zalp-saisonnier"
+site_name = "zalp-winterstellen"
 docs_dir = "docs"
 site_dir = "site"
 
